@@ -4,5 +4,5 @@ I'm an aspiring **Data Analyst** transitioning from **8+ years in BPO operations
 
 - 🎓 **Background:** B.Tech in ECE (RGPV University) | Data Analytics & Python certified (Intellipaat)
 - 🛠️ **Tools:** SQL (PostgreSQL), Python, Power BI, Microsoft Excel
-- 🔭 **Currently building:** End-to-end analytics portfolio for **Parul's Polish** (PostgreSQL schema, Python synthetic data pipeline, and lead-to-booking conversion analysis)
+- - 🔭 **Featured Project:** [Parul's Polish Analytics](https://github.com/Dheerendra-cloud/paruls-polish-analytics) — End-to-end PostgreSQL schema, Python synthetic data pipeline, and lead-to-booking conversion analysis (built for [paruls-polish.github.io](https://paruls-polish.github.io/))
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/dheerendra-mishra-abb269117) | `datawithdheerendra@zohomail.in`
